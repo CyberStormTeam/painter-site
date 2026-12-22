@@ -1,0 +1,6 @@
+data/messages.json
+data/comments.json
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+.DS_Store
